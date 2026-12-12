@@ -383,3 +383,9 @@ Run from the project root directory, not from inside a subdirectory. The `confte
 - ✅ Dashboard, API, and CLI all independently functional
 - ✅ Docker multi-service setup tested
 - ✅ Conflict resolver integrated across all three interfaces
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
